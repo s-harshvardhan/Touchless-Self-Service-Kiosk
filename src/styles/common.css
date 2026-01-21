@@ -1,0 +1,259 @@
+.app-header {
+    height: 70px;
+    font-size: 25px;
+    font-weight: 500;
+    background-color: #fff4cd;
+}
+
+.app-footer {
+    height: 70px !important;
+    font-size: 25px;
+    font-weight: 400;
+    background-color: #b3c8d7;
+}
+
+.app-footer-text {
+    line-height: 70px !important;
+    /* height: 70px !important; */
+}
+
+@media screen and (max-width: 768px) {
+    .app-header {
+        font-size: 20px;
+    }
+    .app-footer {
+        font-size: 20px;
+    }
+}
+
+.app-header-text {
+    line-height: 70px;
+}
+
+.content {
+    background-color: #dadada;
+    height: 681px;
+}
+
+.homepage-selections {
+    background-color: #cfb8ff;
+    width: 250px;
+    margin-top: 30px;
+}
+
+.homepage-icons {
+    font-size: 100px;
+    color: rgb(70, 70, 70);
+}
+
+.bank-card-tap-icon {
+    font-size: 250px;
+    color: rgb(70, 70, 70);
+    animation: bank-card-tap-icon 1s infinite;
+}
+
+@keyframes bank-card-tap-icon {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+#videoElement {
+    transform: rotateY(180deg);
+    -webkit-transform:rotateY(180deg); /* Safari and Chrome */
+    -moz-transform:rotateY(180deg); /* Firefox */
+}
+
+.bank-service-card {
+    height: 100px;
+}
+
+.bank-service-selectors {
+    background-color: #7fc3c5;
+    color: white;
+    border-radius: 10px;
+    height: 350px;
+    width: 90%;
+    /* padding: auto !important; */
+}
+
+.bank-service-icons {
+    font-size: 150px;
+    color: rgb(70, 70, 70) !important;
+}
+
+.amount-adjustment {
+    background-color: #fff4cd;
+    width: 100%;
+}
+
+.cash-dispensed-icon {
+    font-size: 300px;
+    color: #009c41;
+}
+
+.hotel-guest-list {
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+.main-food {
+    background-image: url(../burger-bg.jpg);
+    /* background-blend-mode: lighten; */
+    /* height: 50vh; */
+    color: aliceblue;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.main-food-bg {
+    background-image: url(../burger-bg-faded.png);
+    /* background-blend-mode: lighten; */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.food-service-selector {
+    background-color: white;
+}
+
+.food-service-selector-icon {
+    font-size: 150px;
+}
+
+.lang {
+    border-radius: 50%;
+    height: 80px;
+    width: 80px;
+}
+
+.lang1 {
+    background-image: url(../flag-uk.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+.lang2 {
+    background-image: url(../flag-fr.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.food-nav-buttons {
+    width: 105px;
+    height: 80px;
+}
+
+.food-menu-tab {
+    line-height: 80px;
+}
+.food-menu-tab-active {
+    border: solid 5px white;
+}
+
+.food-item {
+    height: 400px;
+    padding-top: 70px;
+}
+
+.food-nav-buttons-current {
+    width: 115px !important;
+    height: 80px;
+    padding-top: 12px;
+}
+
+.nav-arrow {
+    background-color: rgb(203, 245, 245);
+    border-top-right-radius: 20%;
+    border-bottom-right-radius: 20%;
+    height: 80%;
+    bottom: 20%;
+    left: 77%;
+    width: 40px !important;
+}
+
+.nav-arrow-2 {
+    background-color: rgb(203, 245, 245);
+    border-top-right-radius: 20%;
+    border-bottom-right-radius: 20%;
+    /* height: 80%; */
+    padding-top: 90px;
+    bottom: 20%;
+    left: 77%;
+}
+
+.burger-item {
+    padding: 5px;
+    border-bottom: 2px solid aliceblue;
+    border-right: 2px solid aliceblue;
+    border-radius: 10%;
+    font-weight: 500;
+    background-color: antiquewhite;
+}
+
+.main-hotel-content {
+    background-color: bisque;
+    border-radius: 10px;
+    padding: 10px;
+    /* height: 60vh; */
+}
+
+.scan-id-button {
+    background-color: white;
+    border-radius: 10px;
+    /* transform: scale(1.5); */
+    animation: scan-id-button 1s infinite;
+}
+
+@keyframes scan-id-button {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.flight-seats {
+    list-style-type: none;
+}
+
+.boarding-pass {
+    font-size: 300px;
+    animation: boarding-pass 1s infinite;
+}
+
+@keyframes boarding-pass {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.flight-guest-list {
+    background-color: rgb(204, 204, 204);
+    border-radius: 10px;
+}
+
+.baggage-inputs {
+    width: 10%;
+    height: 40px;
+    margin: 10px;
+}
